@@ -8,4 +8,4 @@ A hands-on portfolio of networking, IT administration, and cybersecurity labs. E
 | --- | --- | --- |
 | [001](Lab-001/README.md) | Cisco Two-PC Network & Port Security | Connectivity and port-security configuration verified |
 
-Lab 001 includes four original screenshots. Its Packet Tracer `.pkt` project file has not yet been supplied.
+Lab 001 includes the original Packet Tracer `.pkt` project, a detailed write-up, and four original verification screenshots.
