@@ -156,11 +156,12 @@ The four screenshots are preserved as supplied, including intermediate states an
 - Save again after sticky addresses are learned, because learning updates the running configuration.
 - A successful switch configuration save and saving the Packet Tracer project are separate steps.
 
-## Files and remaining artifact
+## Project files
 
 ```text
 Lab-001/
 ├── README.md
+├── LAB-001-Two-PC-Network.pkt
 └── screenshots/
     ├── 01-ping-and-arp.png
     ├── 02-mac-table-and-vlan.png
@@ -168,6 +169,6 @@ Lab-001/
     └── 04-secure-macs-and-saved-config.png
 ```
 
-**Packet Tracer project: not included.** The actual `LAB-001-Two-PC-Network.pkt` file was not available in the source conversation or publishing workspace. It must be supplied before it can be added; the screenshots and reconstructed commands are not a substitute for that project file.
+**Packet Tracer project: included.** [Download LAB-001-Two-PC-Network.pkt](LAB-001-Two-PC-Network.pkt) and open it in Cisco Packet Tracer. This is the original user-supplied `cisco tacket pcs1 and pcs2.pkt` file, renamed for the portfolio without changing its contents. The project has not been reopened or retested during publication; the validated results above come from the original screenshot evidence.
 
 Technical checks for the documented network and security configuration passed. Testing an unauthorized MAC address and reboot persistence would provide additional validation in a future extension.
