@@ -1,0 +1,11 @@
+# 1000 IT / Cybersecurity Home Labs
+
+A hands-on portfolio of networking, IT administration, and cybersecurity labs. Each lab documents its setup, configuration, evidence, and results.
+
+## Lab index
+
+| Lab | Topic | Technical status |
+| --- | --- | --- |
+| [001](Lab-001/README.md) | Cisco Two-PC Network & Port Security | Connectivity and port-security configuration verified |
+
+Lab 001 includes four original screenshots. Its Packet Tracer `.pkt` project file has not yet been supplied.
